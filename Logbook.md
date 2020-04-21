@@ -1,1 +1,1 @@
-lesson 1:
+Vecka 17: Jag har försökt komma på något att göra och har beslutat att försöka göra ett brädspel med microbit.
