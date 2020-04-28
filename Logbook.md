@@ -1,1 +1,3 @@
 Vecka 17: Jag har försökt komma på något att göra och har beslutat att försöka göra ett brädspel med microbit.
+
+Vecka 18: Idag har jag jobbat med att försöka ha microbitten hålla koll på vars man är på brädet och att visa olika symboler för event som händer på olika platser på banan. Dom 2 olika event som jag har fixat är "kista" och "monster". Genom att ha programmet ta ett slumpmässigt nummer så får man en bild som ska visa vad man fick.
